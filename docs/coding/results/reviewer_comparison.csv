@@ -1,0 +1,101 @@
+red_id,unit_id,id_deklaracije,stavka,odluka,dokaz,rec,H_A,H_B,ChatGPT,Qwen,disp
+P01,R-mineral-ui__mineral-ui,,R1,da,packages/mineral-ui-tokens/tokens/aliases.json,da,da,da,da,da,False
+P02,R-umd-digital__design-system,,R2,ne,nema,ne,ne,ne,ne,ne,False
+P03,R-adobe__spectrum-web-components,,R8,da,"""exports"": {",da,da,da,da,da,False
+P04,R-Samsung__Tizen.CircularUI,,R2,ne,nema,ne,ne,ne,ne,ne,False
+P05,R-mlibrary__design-system-docs,,R4,ne,nema,ne,ne,ne,ne,ne,False
+P06,R-alphagov__govuk-design-system,,R3,da,"""test"": ""jest"",",da,da,da,da,da,False
+P07,R-meta__astryx,,R2,da,apps/storybook/.storybook/main.ts,da,da,da,da,da,False
+P08,R-mlibrary__design-system-docs,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P09,R-mui__base-ui,,R1,ne,nema,ne,ne,ne,ne,ne,False
+P10,R-Workday__canvas-kit,,R6,da,.github/CODEOWNERS,da,da,da,da,da,False
+P11,R-opencolleges__Uniform,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P12,R-cultureamp__kaizen-design-system,,R8,da,"""exports"": {",da,da,da,da,da,False
+P13,R-Samsung__Tizen.CircularUI,,R4,ne,nema,ne,ne,ne,ne,ne,False
+P14,R-tamagui__tamagui,,R1,da,code/core/themes/src/tokens.ts,da,da,da,da,da,False
+P15,R-opengovsg__camp-design-system,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P16,R-adobe__react-spectrum,,R4,da,.chromatic/custom-addons/chromatic/index.js,da,da,da,da,da,False
+P17,R-cloudscape-design__components,,R4,da,build-tools/tasks/generate-visual-tests.js,da,da,da,da,da,False
+P18,R-sparkdesignsystem__spark-design-system,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P19,R-nuxt__ui,,R5,ne,nema,ne,ne,nejasno,nejasno,ne,True
+P20,R-skbkontur__retail-ui,,R1,da,packages/colors/tokens-default/light.ts,da,da,da,da,da,False
+P21,R-adobe__react-spectrum,,R3,da,"""test:perf"": ""node --test perf/test/*.test.mjs"",",da,da,da,da,da,False
+P22,R-opengovsg__camp-design-system,,R4,da,.github/workflows/chromatic.yml,da,da,da,da,da,False
+P23,R-meta__astryx,,R3,da,apps/docsite/e2e/blog-heading-links.spec.ts,da,da,da,da,da,False
+P24,R-artsy__palette,,R2,da,packages/palette/.storybook/main.js,da,da,da,da,da,False
+P25,R-palantir__blueprint,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P26,R-Samsung__Tizen.CircularUI,,R3,da,test/Appium.CircularUI.Tests/TC/CirclePage.cs,da,da,da,da,da,False
+P27,R-tailwindlabs__headlessui,,R8,da,"""exports"": {",da,da,da,da,da,False
+P28,R-Forsakringskassan__designsystem,,R6,da,CODEOWNERS,da,da,da,da,da,False
+P29,R-grommet__grommet,,R4,da,.github/workflows/approve-chromatic.yml,da,da,da,da,da,False
+P30,R-skeletonlabs__skeleton,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P31,R-Samsung__Tizen.CircularUI,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P32,R-artsy__palette,,R1,da,packages/palette-tokens/src/themes/v3.tsx,da,da,da,da,da,False
+P33,R-nuxt__ui,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P34,R-adobe__react-spectrum,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P35,R-uswitch__ustyle,,R1,ne,nema,ne,ne,ne,nejasno,ne,False
+P36,R-StackExchange__Stacks,,R7,da,adrs/0001-pseudo-private-custom-properties.md,da,da,da,da,da,False
+P37,R-priceline__design-system,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P38,R-sparkdesignsystem__spark-design-system,,R6,da,.github/CODEOWNERS,da,da,da,da,da,False
+P39,R-Workday__canvas-kit,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P40,R-opengovsg__camp-design-system,,R3,da,"""!**/*.spec.*"",",da,ne,ne,nejasno,da,False
+P41,R-semrush__intergalactic,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P42,R-opencolleges__Uniform,,R8,ne,nema,ne,ne,ne,ne,ne,False
+P43,R-meta__astryx,,R1,da,apps/docsite/src/app/playground/themeEditor/RawTokensPanel.tsx,da,da,da,da,da,False
+P44,R-tailwindlabs__headlessui,,R4,ne,nema,ne,ne,ne,ne,ne,False
+P45,R-travelmakers__travelmakers-design,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P46,R-semrush__intergalactic,,R5,da,semcore/accordion/__tests__/accordion.axe-test.tsx,da,da,da,da,da,False
+P47,R-twilio-labs__paste,,R6,da,.github/CODEOWNERS,da,da,da,da,da,False
+P48,R-chanzuckerberg__edu-design-system,,R2,da,.storybook/main.ts,da,da,da,da,da,False
+P49,R-tamagui__tamagui,,R4,da,"""screenshot"": ""node -r esbuild-register ../../node_modules/.bin/playwright test --config ./playwright-screenshot.config.ts"",",da,da,nejasno,nejasno,da,True
+P50,R-travelmakers__travelmakers-design,,R3,ne,nema,ne,ne,ne,ne,ne,False
+P01,R-mineral-ui__mineral-ui,,R5,da,flow-typed/npm/eslint-plugin-jsx-a11y_vx.x.x.js,da,nejasno,da,da,ne,True
+P02,R-ONSdigital__design-system,,R1,nejasno,src/scss/vars/_colors.scss,nejasno,da,ne,nejasno,ne,True
+P03,R-Forsakringskassan__designsystem,,R4,nejasno,packages/vue/src/components/FButton/examples/FButtonFocusVisualTest.vue,nejasno,da,ne,nejasno,ne,True
+P04,R-Forsakringskassan__designsystem,,R5,nejasno,packages/design/src/core/helpers/accessibility/,nejasno,ne,nejasno,nejasno,ne,True
+P05,R-uswitch__ustyle,,R4,ne,nema,ne,ne,ne,ne,ne,False
+P06,R-meta__astryx,,R4,da,.github/scripts/visual-gate/blocking.mjs,da,ne,da,da,da,True
+P07,R-umd-digital__design-system,,R5,da,packages/styles/__tests__/accessibility/index.test.ts,da,ne,nejasno,nejasno,ne,True
+P08,R-Samsung__Tizen.CircularUI,,R8,nejasno,nema,nejasno,nejasno,nejasno,nejasno,nejasno,False
+P09,R-City-of-Helsinki__helsinki-design-system,,R4,da,"""update-snapshots"": ""pnpm exec playwright test --update-snapshots""",da,da,ne,nejasno,da,True
+P10,R-pluralsight__design-system,,R1,nejasno,packages/theme/src/vars/,nejasno,nejasno,ne,nejasno,ne,True
+P11,R-nhsuk__nhsapp-frontend,,R2,ne,nema,ne,ne,ne,ne,ne,False
+P12,R-skeletonlabs__skeleton,,R4,nejasno,sites/plus.skeleton.dev/scripts/screenshots.js,nejasno,ne,nejasno,nejasno,ne,True
+P13,R-otto-de__b2b-design-system,,R5,ne,nema,ne,ne,ne,ne,ne,False
+P14,R-Workday__canvas-kit,,R4,nejasno,modules/react/card/stories/visual-testing/testing.stories.tsx,nejasno,da,ne,nejasno,da,True
+P15,R-palantir__blueprint,,R5,nejasno,packages/core/src/accessibility/,nejasno,ne,nejasno,ne,ne,True
+P16,R-priceline__design-system,,R2,da,apps/storybook/.storybook/main.ts,da,da,da,da,da,False
+P17,R-adobe__spectrum-web-components,,R1,da,.ai/skills/token-update/SKILL.md,da,nejasno,da,nejasno,ne,True
+P18,R-mineral-ui__mineral-ui,,R4,ne,nema,ne,da,ne,da,da,True
+P19,R-govtechsg__sgds,,R2,da,.github/workflows/sync-storybook-stories.yml,da,nejasno,da,nejasno,da,True
+P20,R-artsy__palette,,R4,da,"""visual-test"": ""chromatic test --exit-zero-on-changes --project-token n02zjqmdqq""",da,da,da,da,da,False
+P21,R-govtechsg__sgds,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P22,R-Forsakringskassan__designsystem,,R8,da,"""exports"": {",da,da,da,da,da,False
+P23,R-mui__material-ui,,R5,da,"""a11y:scorecard"": ""node scripts/a11yScorecard/index.mjs"",",da,ne,da,da,da,True
+P24,R-skbkontur__retail-ui,,R4,da,packages/react-ui/.storybook/styles/forScreenshotTests.ts,da,nejasno,ne,da,da,True
+P25,R-enigma-io__boundless,,R1,nejasno,../../variables.styl variables.styl,nejasno,da,ne,nejasno,ne,True
+P26,R-mantinedev__mantine,,R4,ne,nema,ne,ne,ne,ne,ne,False
+P27,R-umd-digital__design-system,,R3,da,packages/builder/__tests__/ElementBuilder.test.ts,da,da,da,da,da,False
+P28,R-nuxt__ui,,R2,ne,nema,ne,ne,ne,ne,ne,False
+P29,R-pluralsight__design-system,,R5,nejasno,- run: rm -rf examples && rm -rf testbed-a11y,nejasno,ne,nejasno,nejasno,ne,True
+P30,R-mineral-ui__mineral-ui,,R7,da,docs/rfcs/_new-component.md,da,nejasno,da,da,da,True
+P31,R-italia__bootstrap-italia,,R1,da,"""design-tokens-italia"": ""^1.3.3"",",da,da,ne,da,da,True
+P32,R-mlibrary__design-system-docs,,R7,ne,nema,ne,ne,ne,ne,ne,False
+P33,R-airbnb__lunar,,R4,ne,nema,ne,da,ne,da,da,True
+P34,R-mui__material-ui,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P35,R-opencolleges__Uniform,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P36,R-skeletonlabs__skeleton,,R1,da,packages/cli/src/commands/migrate/migrations/skeleton-5/utility/token-mappings.ts,da,nejasno,da,da,ne,True
+P37,R-mui__base-ui,,R4,nejasno,"""@playwright/test"": ""1.65.1"",",nejasno,ne,ne,nejasno,ne,False
+P38,R-priceline__design-system,,R6,ne,nema,ne,ne,ne,ne,ne,False
+P39,R-contentful__forma-36,,R7,ne,nema,ne,nejasno,ne,nejasno,da,True
+P40,R-SAP__fundamental,,R1,nejasno,scss/_settings.scss,nejasno,nejasno,da,nejasno,da,True
+P41,R-City-of-Helsinki__helsinki-design-system,,R6,da,CODEOWNERS,da,da,da,da,da,False
+P42,R-italia__bootstrap-italia,,R3,nejasno,"""test-htmlproofer"":",nejasno,da,ne,da,ne,True
+P43,R-twilio-labs__paste,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P44,R-buzzfeed__solid,,R1,nejasno,_lib/solid-helpers/_variables.scss,nejasno,da,ne,nejasno,ne,True
+P45,R-tailwindlabs__headlessui,,R5,da,packages/@headlessui-react/src/test-utils/accessibility-assertions.ts,da,ne,da,da,ne,True
+P46,R-twilio-labs__paste,,R7,nejasno,internal-docs/engineering/ADR/0000-template.md,nejasno,nejasno,da,nejasno,da,True
+P47,R-Cloudflare__kumo,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P48,R-WordPress__gutenberg,,R2,da,"""name"": ""@wordpress/storybook"",",da,da,da,da,da,False
+P49,R-italia__bootstrap-italia,,R9,ne,nema,ne,ne,ne,ne,ne,False
+P50,R-twilio-labs__paste,,R2,da,.storybook/main.ts,da,da,da,da,da,False
