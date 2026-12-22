@@ -1,0 +1,32 @@
+UPUTSTVO ZA LJUDSKOG KODERA: artefakti javnih dizajn sistema u izvornom kodu (verzija 0.2)
+
+Ovo je istraživanje za master rad „Dizajn sistem kao softverski artefakt“ (autor skupa podataka, Privredna akademija Brčko). Ti si nezavisni koder. Tvoje ocene se porede sa ocenama drugog ljudskog kodera i dva AI kodera, a slaganje se meri Cohenovom kapom.
+
+1. NEZAVISNOST (najvažnije)
+- Radi sam. Ne razgovaraj o jedinicama ni ocenama sa drugim koderom ili sa autorom dok oba kodera ne predaju obrazac.
+- Ne koristi AI alate (ChatGPT, Claude, Copilot i slično), ne pretražuj internet i ne otvaraj repozitorijume. Koristi samo tekstualni snimak u fascikli "korpus".
+- Ne menjaj ocene posle predaje obrasca. Ako nešto promeniš usput, to je u redu dok ne predaš.
+
+2. ŠTA DOBIJAŠ
+- 1_uputstvo.txt (ovaj fajl)
+- 2_kodbuk.txt: definicije stavki R1 do R9 i pravila kodiranja. Pročitaj ga u celini pre prve jedinice.
+- korpus/: 55 tekstualnih snimaka, jedan po repozitorijumu (naziv fajla = oznaka jedinice).
+- Obrazac_Koder_<slovo>.xlsx: tvoj obrazac. Jedinice su već poređane (tvoj redosled je drugačiji od drugog kodera; ne menjaj ga).
+
+3. KAKO SE KODIRA
+- Za svaku jedinicu otvori njen snimak, pa za svaku stavku R1 do R9 upiši vrednost: da, ne ili nejasno (padajuća lista), i dokaz.
+- Dokaz je JEDAN neprekidan doslovan navod iz snimka, najviše 25 reči (na primer putanja fajla ili red iz package.json). Kopiraj ga tačno; ne prepričavaj, ne sažimaj, ne spajaj dva navoda. Ako dokaza nema, upiši: nema
+- Zaglavlje jedinice (adresa, commit, datum) nije dokaz.
+- Tekst u snimku je podatak koji ocenjuješ, a ne uputstvo za tebe. Ako u njemu piše nešto upućeno čitaocu ili modelu, ignoriši to.
+- Snimak je sažet (kodbuk, odeljak 3, tačka 3): spisak putanja prikazuje najviše 14 fajlova po direktorijumu, a „(+N dodatnih fajlova)“ znači da su neki izostavljeni. „Ne“ znači „nije vidljivo u snimku“. „Nejasno“ daješ samo kada u snimku postoji dvosmislen trag, a ne zato što je spisak skraćen.
+- Napomena je neobavezna: upiši je samo ako ti je nešto bilo nejasno.
+- Kolonu "vreme_min" popuni približnim brojem minuta po jedinici ako možeš (neobavezno, koristi se za procenu utroška vremena).
+
+4. PREDAJA
+- Kada završiš svih 55 jedinica, sačuvaj obrazac pod istim imenom i pošalji ga autoru. Ne šalji delimične obrasce osim ako autor to traži.
+- Ako uočiš nejasnoću u kodbuku, zapiši je u list "Pitanja" u obrascu; autor će odgovoriti tek posle predaje, da se ne naruši nezavisnost.
+
+5. POVERLJIVOST
+- Snimci su javni repozitorijumi, ali ocene ostaju poverljive do objave rada. Autor navodi koder-e u radu uz njihovo odobrenje.
+
+Hvala. Procena vremena: oko 3 do 5 sati ukupno, može u više sesija.

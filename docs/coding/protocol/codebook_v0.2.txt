@@ -1,0 +1,39 @@
+# Codebook: artefakti javnih dizajn sistema u izvornom kodu (nacrt v0.2)
+
+Status: nacrt, verzija 0.2 (12.12.2026.), posle pilota na 28 jedinica. Izmene u odnosu na v0.1: (a) pravilo 3 o vrednosti „ne“ i „nejasno“, (b) pravilo 8 o doslovnom dokazu, (c) stavka R8 obuhvata sve priložene package.json fajlove. Posle validacije na 27 jedinica protokol se zaključava (isti postupak kao za dokumentaciju).
+
+## 1. Cilj i jedinica analize
+
+- **Cilj:** utvrditi koji se inženjerski artefakti (tokeni, Storybook, testovi, vizuelna regresija, provera pristupačnosti, vlasništvo nad kodom, dokumenti o odlukama, izvoz paketa, veza sa Figmom) javno vide u repozitorijumima dizajn sistema, i proveriti da li se ono što je mereno skriptom (podaci iz repozitorijuma) slaže sa ocenom nezavisnog kodera.
+- **Jedinica analize:** javni repozitorijum dizajn sistema na GitHub-u, u stanju fiksiranog snimka (commit je naveden u zaglavlju jedinice).
+- **Uzorak:** 55 repozitorijuma, stratifikovani slučajni izbor iz skupa Artefakti (213 repozitorijuma sa uspešnim merenjem), nasumično seme 20261212, po tri sloja: dizajn sistemi (DS), UI biblioteke i dizajn sistemi javnog sektora. Pravilo izuzimanja, zadato pre kodiranja: snimak sa manje od 30 fajlova ne ulazi u uzorak i zamenjuje se sledećim iz istog sloja po istom redosledu. Izuzeti su navedeni u fajlu izuzeti.json.
+- **Šta je jedinica teksta:** tekstualni snimak repozitorijuma: zaglavlje (adresa, commit, datum), sažet spisak putanja i izabrani ključni fajlovi (package.json, CODEOWNERS, konfiguracija Storybook-a, radni tokovi). Snimak nije ceo repozitorijum.
+
+## 2. Stavke (nivo R, jedan red po repozitorijumu)
+
+- **R1. Tokeni dizajna u kodu:** da = postoji direktorijum, fajl ili paket čiji naziv ili sadržaj u snimku jasno ukazuje na tokene dizajna (na primer putanja sa „token“, ili fajl sa CSS promenljivama ili JSON tokenima); ne = nema takvog traga u snimku; nejasno = trag je dvosmislen ili je spisak skraćen na mestu gde bi trag bio.
+- **R2. Storybook:** da = postoji direktorijum .storybook ili je Storybook naveden u zavisnostima ili skriptama paketa; ne = nema traga.
+- **R3. Automatski testovi komponenti:** da = postoje fajlovi testova (na primer *.test.*, *.spec.*, direktorijum __tests__ ili test) ili skripta za testiranje u package.json; ne = nema traga.
+- **R4. Vizuelna regresija:** da = postoji alat ili radni tok za poređenje slika ekrana (na primer Chromatic, Percy, BackstopJS, Loki, ili Playwright snimci ekrana u testovima); ne = nema traga.
+- **R5. Automatska provera pristupačnosti:** da = postoji alat za automatsku proveru pristupačnosti (na primer axe, jest-axe, pa11y, Storybook a11y dodatak, Lighthouse) u zavisnostima, skriptama, radnim tokovima ili nazivima fajlova; ne = nema traga.
+- **R6. CODEOWNERS:** da = u snimku postoji fajl CODEOWNERS (u korenu, .github ili docs); ne = nema ga.
+- **R7. RFC ili ADR dokumenti:** da = postoji direktorijum ili fajlovi sa dokumentima o odlukama (na primer rfcs, adr, decisions, proposals sa pojedinačnim dokumentima o odlukama); ne = nema traga; opšti CONTRIBUTING ili CHANGELOG fajl nije dokument o odluci.
+- **R8. Polje „exports“ u package.json:** da = bar jedan package.json priložen u snimku (u korenu ili u nekom paketu) sadrži polje "exports"; ne = priloženi package.json fajlovi ga nemaju; nejasno = package.json nije priložen u snimku.
+- **R9. Figma Code Connect:** da = postoje fajlovi *.figma.tsx, *.figma.ts, *.figma.js ili zavisnost @figma/code-connect, ili fajl figma.config.json; ne = nema traga.
+
+**Dozvoljene vrednosti:** "da", "ne", "nejasno". Za svaku stavku se upisuje doslovan dokaz.
+
+## 3. Pravila kodiranja
+
+1. Kodira se samo na osnovu priloženog snimka. Ne koristi se znanje iz sećanja o repozitorijumu i ne pretražuje se internet.
+2. Dokaz je doslovan navod iz snimka (putanja fajla, red iz package.json ili radnog toka), najviše 25 reči. Ako dokaza nema, upisuje se "nema".
+3. **Snimak je sažet.** Spisak putanja prikazuje najviše 14 fajlova po direktorijumu, a ključni obrasci (token, story, test, a11y, chromatic, codeowners, rfc, adr, figma, workflow) imaju prednost; linija „(+N dodatnih fajlova)“ znači da su neki fajlovi izostavljeni. Zato važi: "da" se daje čim postoji jasan trag u snimku; "ne" se daje kada traga nema u snimku, i to znači „nije vidljivo u snimku“, a ne „dokazano da ne postoji“. Ključni obrasci imaju prednost u spisku, pa izostanak traga za njih jeste podatak. Vrednost "nejasno" se daje samo kada u snimku postoji dvosmislen trag (na primer fajl čiji naziv možda pripada stavci), a ne zato što je spisak skraćen.
+4. Naziv fajla ili zavisnost je dovoljan trag samo ako jasno pripada traženoj stavci (na primer fajl „stories“ za Storybook). Reč koja se slučajno poklapa (na primer „test“ u nazivu demo stranice bez testova) nije dokaz.
+5. Zavisnosti navedene samo u devDependencies ili peerDependencies računaju se kao trag.
+6. Vrednost „nejasno“ se rešava posle prve runde dogovorom kodera i recenzenta; njen broj se navodi posebno i ne ulazi u računanje slaganja.
+7. Zaglavlje jedinice (adresa, commit, datum) nije dokaz ni za jednu stavku.
+8. Dokaz se prepisuje znak po znak iz snimka (putanja, red iz package.json ili radnog toka). Opis svojim rečima („package.json sadrži polje exports“) nije dokaz; umesto njega se prepisuje sam red (na primer "exports": {...) ili putanja.
+
+## 4. Veza sa merenjem skriptom
+
+Skup Artefakti sadrži za iste repozitorijume vrednosti dobijene skriptom (kolone token_css_vars, storybook, test_files, visual_regression, a11y_dependencies, codeowners, rfc_or_adr, npm_exports_field, code_connect_files). Koder te vrednosti ne vidi. Posle kodiranja se po stavci računa slaganje kodera sa skriptom, kao dopuna slaganju među koderima.

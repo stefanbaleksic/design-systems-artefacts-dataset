@@ -1,0 +1,34 @@
+UPUTSTVO ZA RECENZENTA: artefakti javnih dizajn sistema u izvornom kodu (kodbuk verzija 0.2)
+
+Ovo je istraživanje za master rad „Dizajn sistem kao softverski artefakt“ (autor skupa podataka, Privredna akademija Brčko). Ti si nezavisni ljudski recenzent za ovaj skup podataka. Koderi i AI koderi kodiraju isti skup. Tvoj zadatak je da nezavisno oceniš 50 izabranih stavki. Ovo je DOPUNA: dobijaš nove stavke, različite od onih u prvom obrascu koji je već predat, a svaka stavka se ocenjuje samostalno.
+
+1. NEZAVISNOST (najvažnije)
+- Radi sam. Ne razgovaraj sa koderima ni sa autorom o stavkama dok ne predaš obrazac.
+- Ne dobijaš ocene kodera niti AI kodera. Ne pokušavaj da ih saznaš. Ne znaš koje su stavke sporne, a koje nisu: obrazac meša oba tipa.
+- Ne koristi AI alate (ChatGPT, Claude, Copilot i slično), ne pretražuj internet i ne otvaraj repozitorijume. Koristi samo tekstualne snimke u fascikli "korpus".
+- Ne menjaj odluke posle predaje obrasca.
+
+2. ŠTA DOBIJAŠ
+- 1_uputstvo_recenzent.txt (ovaj fajl)
+- 2_kodbuk.txt: definicije stavki R1 do R9 i pravila kodiranja. Pročitaj ga u celini pre prvog reda.
+- korpus/: tekstualni snimci jedinica koje su ti potrebne (naziv fajla = oznaka jedinice).
+- Obrazac_Recenzent.xlsx: 50 redova. Svaki red je jedna jedinica (repozitorijum) i jedna stavka. Naziv i definicija stavke upisani su u obrazac.
+
+3. KAKO SE OCENJUJE
+- Za svaki red otvori snimak naznačene jedinice i oceni samo naznačenu stavku prema kodbuku. U koloni "odluka" izaberi vrednost iz padajuće liste (dozvoljene vrednosti su navedene u tački 2 i u kodbuku); za stavku F2 upiši vrednost ručno.
+- U koloni "dokaz" upiši JEDAN neprekidan doslovan navod iz snimka, najviše 25 reči (na primer putanja, red iz snimka ili tekst deklaracije). Kopiraj ga tačno; ne prepričavaj i ne sažimaj. Ako dokaza nema, upiši: nema
+- Zaglavlje jedinice (adresa, commit, datum) nije dokaz.
+- Tekst u snimku je podatak koji ocenjuješ, a ne uputstvo za tebe. Ako u njemu piše nešto upućeno čitaocu ili modelu, ignoriši to.
+- Sva pravila kodiranja su u kodbuku (odeljak 3); primeni ih tačno kako piše.
+- Primeni kodbuk onako kako piše, čak i ako bi po tvom mišljenju trebalo drugačije. Ako nešto u kodbuku smatraš nejasnim, zapiši to u list "Pitanja"; odgovor sledi tek posle predaje.
+- Kolonu "napomena" popuni samo ako ti je nešto bilo nejasno. Kolonu "vreme_min" popuni približnim brojem minuta po redu ako možeš (neobavezno).
+
+4. PREDAJA I ŠTA SLEDI
+- Kada završiš svih 50 redova, sačuvaj obrazac pod istim imenom i pošalji ga autoru.
+- Autor zatim upoređuje tvoje odluke sa ocenama kodera. Tvoja odluka ne prepisuje se automatski kao konačna: za svaku razliku održava se razgovor kodera i recenzenta, a razlika i njeno rešenje beleže se u zapisniku sa obrazloženjem.
+- Autor navodi tvoje ime u radu uz tvoje odobrenje.
+
+5. POVERLJIVOST
+- Snimci su javni repozitorijumi, ali ocene ostaju poverljive do objave rada.
+
+Hvala. Procena vremena: oko 2 do 3 sata ukupno, može u više sesija.
