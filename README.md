@@ -19,6 +19,7 @@ npm exports field, and semantic-version tags.
 
 | Path | Content |
 |---|---|
+| `docs/coding/` | Coding documentation: codebook, instructions for human and AI coders, empty forms, disagreement record and agreement tables (see docs/coding/README.md). |
 | `data/artefacts.csv` | **The release.** 220 rows, 21 columns, in the order of `data_dictionary.csv`. Use this file. |
 | `data/data_dictionary.csv` | Every column: type, allowed values, meaning, rule, and the original key on the published page. |
 | `data/release_changes.csv` | Every value that differs from the published page (636 values). |
